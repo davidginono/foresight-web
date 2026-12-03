@@ -1,5 +1,5 @@
 import { useLanguage } from './Language.jsx';
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { attributesToProps } from "html-react-parser";
 import { track } from './analytics.js';
 import { company } from './siteContent.js';
@@ -50,13 +50,22 @@ export function LocalForm({ attributes, children }) {
       setResult({sent:false});
     } finally { clearTimeout(timeout);setSending(false); }
   }
+  const contactLinks = <>
+    <a href={`mailto:${company.sales}`}>{company.sales}</a>{' '}{t("or call")}{' '}
+    {company.phones.map(({ display, international }, index) => (
+      <Fragment key={international}>
+        {index > 0 && <> {t("or")} </>}
+        <a href={`tel:${international}`}>{display}</a>
+      </Fragment>
+    ))}
+  </>;
   return <form {...attributesToProps(attributes)} onSubmit={submit} aria-busy={sending} onChange={()=>{if(submitted)setSubmitted(false);if(result)setResult(null);}}>
-    {ready !== true && <p className="ux-form-notice" role="status">{t(ready === null ? 'Checking online enquiries…' : 'Online enquiries are not available yet. Please email')} {ready !== null && <><a href={`mailto:${company.sales}`}>{company.sales}</a>{' '}{t("or call")}{' '}<a href={`tel:${company.telephone}`}>{company.phone}</a>.</>}</p>}
+    {ready !== true && <p className="ux-form-notice" role="status">{ready === null ? t('Checking online enquiries…') : <>{t('Online enquiries are not available yet. Please email')} {contactLinks}.</>}</p>}
     {bundled && <div hidden aria-hidden="true"><label>{t("Leave this field empty")}<input name="website" type="text" autoComplete="off" tabIndex={-1}/></label></div>}
     <p className="ux-form-help">{t("Fields marked")}{' '}<span aria-hidden="true">*</span>{' '}{t("are required.")}</p>
     <fieldset className="local-form-fields" disabled={sending}>{children}</fieldset>
     {sending && <p role="status">{t("Sending your message…")}</p>}
-    {submitted && <p ref={feedback} tabIndex={-1} className="local-form-feedback" role="status">{t("Message not sent. Online enquiries are not available yet. Email")}{' '}<a href={`mailto:${company.sales}`}>{company.sales}</a>{' '}{t("or call")}{' '}<a href={`tel:${company.telephone}`}>{company.phone}</a>{' '}{t("for help.")}</p>}
-    {result && <p ref={feedback} tabIndex={-1} className="local-form-feedback" data-submission-status={result.sent?'success':'error'} role={result.sent?'status':'alert'}>{result.sent ? t("Thank you. Your message was sent. Our team will contact you.") : `${t("Message not sent. Email")} ${company.sales} ${t("or call")} ${company.phone}.`}</p>}
+    {submitted && <p ref={feedback} tabIndex={-1} className="local-form-feedback" role="status">{t("Message not sent. Online enquiries are not available yet. Email")} {contactLinks} {t("for help.")}</p>}
+    {result && <p ref={feedback} tabIndex={-1} className="local-form-feedback" data-submission-status={result.sent?'success':'error'} role={result.sent?'status':'alert'}>{result.sent ? t("Thank you. Your message was sent. Our team will contact you.") : <>{t("Message not sent. Email")} {contactLinks}.</>}</p>}
   </form>;
 }

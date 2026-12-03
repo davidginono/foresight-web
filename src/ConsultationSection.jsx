@@ -20,7 +20,12 @@ export function ConsultationSection({id='consultation',product=''}) {
           <li><FileText size={24} aria-hidden="true"/><div><h3>{t("Ask for a price")}</h3><p>{t("Agree what you need before we quote.")}</p></div></li>
         </ul>
         <div className="consultation-next"><h3>{t("What happens next?")}</h3><p>{t("Once we receive your message, we contact you to agree the next step.")}</p></div>
-        <div className="consultation-contacts"><a href={`mailto:${company.sales}`}><Mail size={18} aria-hidden="true"/>{company.sales}</a><a href={`tel:${company.telephone}`}><Phone size={18} aria-hidden="true"/>{company.phone}</a></div>
+        <div className="consultation-contacts">
+          <a href={`mailto:${company.sales}`}><Mail size={18} aria-hidden="true"/>{company.sales}</a>
+          {company.phones.map(({ display, international }) => (
+            <a key={international} href={`tel:${international}`}><Phone size={18} aria-hidden="true"/>{display}</a>
+          ))}
+        </div>
       </div>
       <InquiryForm consultation product={product}/>
     </div>

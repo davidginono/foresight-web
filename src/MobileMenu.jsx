@@ -30,7 +30,10 @@ export function MobileMenu({ onClose, onNavigate, trigger, path }) {
       <div className="ux-menu-top"><ImageAsset src="/assets/wp-content/uploads/2024/09/Computer-resources-logo.png" alt="Computer Resources (T) Limited" /><button type="button" onClick={onClose} aria-label={t("Close navigation")}>{t("Close")}</button></div>
       {navigation.map(item=>item.links?<details key={item.label}><summary><span>{t(item.label)}</span><ChevronDown className="nav-chevron" size={18} aria-hidden="true" /></summary><div>{link(item.href,item.overview)}{item.links.map(([label,href])=><span key={label}>{link(href,label)}</span>)}</div></details>:<a key={item.label} href={item.href} aria-current={item.href===path?"page":undefined}><span>{t(item.label)}</span><ArrowRight className="nav-arrow" size={18} aria-hidden="true" /></a>)}
       {link('/contact-us/','Contact us')}
-      <a className="ux-primary" href="/request-demo/">{t("Request a demo")}<ArrowUpRight className="nav-arrow" size={19} aria-hidden="true" /></a><a className="ux-menu-phone" href={`tel:${company.telephone}`} onClick={e=>e.stopPropagation()}>{company.phone}</a>
+      <a className="ux-primary" href="/request-demo/">{t("Request a demo")}<ArrowUpRight className="nav-arrow" size={19} aria-hidden="true" /></a>
+      {company.phones.map(({ display, international }) => (
+        <a key={international} className="ux-menu-phone" href={`tel:${international}`} onClick={e=>e.stopPropagation()}>{display}</a>
+      ))}
     </nav>
   </div>,document.body);
 }

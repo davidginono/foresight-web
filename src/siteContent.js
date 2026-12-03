@@ -1,6 +1,10 @@
 export const company = {
   name: 'Computer Resources (T) Limited', sales: 'info@foresight.co.tz', general: 'info@foresight.co.tz', support: 'support@foresight.co.tz',
-  phone: '0762 210 721', telephone: '+255762210721', address: 'Himo Road, Philips Area, Arusha, Tanzania',
+  phones: [
+    { display: '0762 210 721', international: '+255762210721' },
+    { display: '0784 490 044', international: '+255784490044' },
+  ],
+  address: 'Himo Road, Philips Area, Arusha, Tanzania',
   streetAddress: 'Himo Road, Philips Area',
   mapLocation: 'JPM5+PF Arusha',
   playStore: 'https://play.google.com/store/apps/details?id=app.foresightfin.foresight_financials',

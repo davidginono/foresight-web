@@ -21,7 +21,7 @@ export function pageMetadata(path, fallback='Foresight', locale='en') {
   if(['/general-version-release/','/foresight-software-training-seminar/','/2024/09/12/','/category/new-release/','/category/training/','/author/foresight/'].includes(path))name=`${translate(locale,'Archive')}: ${name}`;
   return {title:`${name} | Foresight`,description};
 }
-export const organizationData = { '@context':'https://schema.org', '@type':'Organization', name:company.name, alternateName:'Foresight', url:'https://foresight.co.tz/', email:company.sales, telephone:company.telephone, address:{'@type':'PostalAddress',streetAddress:company.streetAddress,addressLocality:'Arusha',addressCountry:'TZ'} };
+export const organizationData = { '@context':'https://schema.org', '@type':'Organization', name:company.name, alternateName:'Foresight', url:'https://foresight.co.tz/', email:company.sales, telephone:company.phones.map(({ international }) => international), address:{'@type':'PostalAddress',streetAddress:company.streetAddress,addressLocality:'Arusha',addressCountry:'TZ'} };
 export function updateMetadata(path, fallback, locale) {
   const meta=pageMetadata(path,fallback,locale);
   document.title=meta.title;
