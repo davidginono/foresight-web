@@ -4,6 +4,7 @@ const image=(name,source,position='center')=>({src:`/assets/heroes/${name}.webp`
 
 // Local sources for photographic heroes.
 const heroPhotos={
+  tanzanianWorkplace:{src:'/assets/heroes/tanzanian-workplace.webp',position:'center'},
   workplace:image('workplace','2024/09/pexels-fauxels-3183190.jpg'),
   members:image('members','2024/09/Computer-Resources-T-Limited-6.jpg'),
   community:image('community','2024/09/group-happy-african-volunteers-hugs-park-africa-volunteering-charity-people-ecology-concept.jpg'),
@@ -22,7 +23,7 @@ const heroPhotos={
 export const heroAssets=Object.values(heroPhotos);
 
 const routes={
-  '/':heroPhotos.workplace,
+  '/':heroPhotos.tanzanianWorkplace,
   '/saccos-microfinance-system/':heroPhotos.members,
   '/union-management-system/':heroPhotos.community,
   '/amcos-management-system/':heroPhotos.agriculture,

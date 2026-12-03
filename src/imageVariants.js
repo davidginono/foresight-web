@@ -78,6 +78,14 @@ export default {
     "mobile": "/assets/images/7b05f288847789c9-960.webp",
     "preview": "data:image/webp;base64,UklGRlQCAABXRUJQVlA4IEgCAABQDACdASowACUAPvlgqk6qpSOiMdzKAVAfCWwAnTK4yHkJBXQY7bznotNggVgHJbbLY0oLTB6QZW9n0kUT8H+Vlnc++hoM2jEbC3dljm6E8klGu39HkUq2WhLf24QujNtS9nDrnjCOpB0HAAD+86xGiYS0hK6QQSZ3DipYZR48nyT4Bp8n3i5uLTGkrCucz48n+OsmgOeaH0CUswyhaccTD3CDP1c/5EeiWhCW6WI9avOJlsC39JwObdDzbu2dDn1LXqX10lN5N7QHxwKKuFaRurnAEKci2YekB5jwpdsEKm9BXdjIYOdASa6e4ynUWonstJ1utBNroWViBBTKU748GOUwto4Ybbuw4DFr5mQ4+EGF8wEc4T+eCuhSQ+uf5ZHK2iXv8jZh/biNMsFN3SCfUKJ6nSvuJR7Xf//VdaprcvPBXJtKzCeCaAdwFZwM7YTjC+oXaZD2VIEpY8on+Lx99QKi1P5eXjUt/mj1TKJwN85D7Obp5RyoI9CkUxi14KGV+bufOHenuVyApCTY63qpOu0lkopYXn78WxV5EbHPbktSzKcD1lFcNYB5bDzPbwh1gBWXRNfqGx+hR7kUe+vJKdjI86KUqo8ldmXoZvoPpZ6+ISY0FULGEac1DAVF37JyHuYi1K5TriIqJ805fKdnl9LEpK+OCiUYMCfHC8+3Er9+8p2kqtripLdmUCfLMPfEown8aYdTTnO/9bzYEfMDULvAJMVFeG9l9OsUl/bUBzoOTpXk2iZ43wd2JmdKaLaOixwl2QAAAA=="
   },
+  "/assets/heroes/tanzanian-workplace.webp": {
+    "src": "/assets/images/43f0e8bbd54418eb-1536.webp",
+    "srcSet": "/assets/images/43f0e8bbd54418eb-960.webp 960w, /assets/images/43f0e8bbd54418eb-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "mobile": "/assets/images/43f0e8bbd54418eb-960.webp",
+    "preview": "data:image/webp;base64,UklGRtYBAABXRUJQVlA4IMoBAADQCQCdASowACAAPtlSoE6oJKMiOqgBABsJbACdM401bdXtgOeq0zPeeJ8EzBquHchKtaT6MMw+ZxjnSOEZOCp7lPb4WA6bauc9JBYyGq3D/Eu/Y9q/IAAA/vfbRpKnvv4byQQs+94jb7wrlduwVdIlpWMJZVBAcq3R0xshuegfqwmyHZHrvfkp/wNkYkxr8WInYcXnFg2Rfbrr7us8j2gU+vf+nl5G4FHv6w0kZUPuxtMccNoCoYASIdb5lBmmm1OpOp9wqHBCJC9OUmm2Zox0GVIsW8cemE4Om6vjBn1sif+SFgv888xD9rk/eaEtsuRaiW988xBsFxNUpVIIwCnweWKMmMc7IrPIo2kr/BFW3MUVNn0pCcYS/aQzpV5968BDIX5LewZE2qyH33W1ML8FBM2kDtSE+Kz/0UOnIf2e2fAGNvp2YF0Zg4SUbr96VrJBJs/WCeEKIYbUxQVzvbkIL+99b2Caeg2sqgLz4zhLo6LNeg2IseqEnyLPdyFUpHMTujvomHN6Z+cdUwmJRp+f95hpP/jDL60cufJEkkNdZY7TWK93AXeF9mTBBcACeOCVWPArwhpDYEjnY5vrbgjktnCc/G3t+YYAAA=="
+  },
   "/assets/heroes/training.webp": {
     "src": "/assets/images/3e86b24e4ddd44ef-1920.webp",
     "srcSet": "/assets/images/3e86b24e4ddd44ef-960.webp 960w, /assets/images/3e86b24e4ddd44ef-1920.webp 1920w",
