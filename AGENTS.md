@@ -94,6 +94,8 @@ The user reported images lingering on placeholders when opening the website. Ser
 
 The user requested a homepage hero that represents the Tanzanian setting. Use the edited overhead workplace photograph featuring Black Tanzanian colleagues’ hands and retain the editorial framing, responsive image loading and parallax. The original workplace photograph remains available for the other pages that use it.
 
+The user requested removing the two device illustrations and their caption from the homepage’s “Tools for your daily work” section. Keep the feature descriptions, setup note and Technology link.
+
 Add “See Mobile app video” to the shared Download Our App section on Home, SACCOS and Technology. Link to `/saccos-microfinance-system/#application-preview`, which contains the user's local member-app recording with click-to-play controls. Following the link must not start playback automatically.
 
 On 18 November 2026 the user requested removing the Services section and all its related pages. Retire `/services/`, `/implementation-guide/`, `/training/` and `/software-consultancy-and-service/`, their dedicated components and incoming links. Keep cooperative and other business product pages, educational resources, historical announcements and product setup/support qualifications. The user then requested renaming the Solutions navigation label to Services: the surviving Services menu lists products and links to the homepage solutions anchors; it does not restore the retired service pages. This supersedes earlier requirements to retain those four public routes.

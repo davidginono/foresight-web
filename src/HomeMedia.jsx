@@ -28,15 +28,3 @@ export function PartnerLinks() {
     </a>)}
   </div>;
 }
-
-export function DeviceArtwork() {
-  const { t } = useLanguage();
-
-  return <figure className="homepage-device-art">
-    <div className="tw:grid tw:grid-cols-1 tw:gap-6 tw:md:grid-cols-2">
-      <ImageAsset src={`${uploads}pngwing.com-1.png`} alt={t("Illustration of a laptop, tablet and mobile phone")} loading="lazy" sizes="(max-width: 767px) calc(100vw - 40px), 620px"/>
-      <ImageAsset src={`${uploads}pngegg.png`} alt={t("Illustration of desktop, laptop and handheld devices")} loading="lazy" sizes="(max-width: 767px) calc(100vw - 40px), 620px"/>
-    </div>
-    <figcaption>{t("Device illustration. We confirm the right setup with you.")}</figcaption>
-  </figure>;
-}

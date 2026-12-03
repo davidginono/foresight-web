@@ -7,7 +7,7 @@ import { ArrowUpRight, ArrowRight, UsersRound, Wallet, HandCoins, ChartNoAxesCom
 import { ApplicationPreview } from './ApplicationPreview.jsx';
 import { PageHero as Intro, HeroImageContext } from './PageHero.jsx';
 import { heroForPath } from './heroImages.js';
-import { PartnerLinks, DeviceArtwork, solutionImages } from './HomeMedia.jsx';
+import { PartnerLinks, solutionImages } from './HomeMedia.jsx';
 import { Testimonials, ClientLogos } from './Testimonials.jsx';
 import { ConsultationSection } from './ConsultationSection.jsx';
 export { nativePaths };
@@ -46,7 +46,7 @@ function Home() {
     ['Mobile access','Members can view supported account details through participating institutions.'],
     ['System integration','Link systems and reports where supported and agreed.'],
     ['Implementation and training','Train your team. Get help under your service agreement.'],
-  ]} /><DeviceArtwork /><ScopeNote /><a className="strategy-text-link" href="/technology/">{t("Explore the technology →")}</a></Section>
+  ]} /><ScopeNote /><a className="strategy-text-link" href="/technology/">{t("Explore the technology →")}</a></Section>
 
   <Section id="partners" title={t("Our Partners")} className="strategy-cream"><PartnerLinks /></Section>
   <Section id="client-experiences" className="strategy-testimonials" eyebrow={t("Client experiences")} title={t("What Our Clients Say")}><Testimonials preview /><a className="strategy-text-link" href="/testimonials/">{t("Read all client testimonials")}<ArrowRight className="nav-arrow" size={18} aria-hidden="true"/></a></Section>
